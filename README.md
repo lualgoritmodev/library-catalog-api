@@ -1,2 +1,11 @@
-# Cadastrar-Pessoa-Spring-Boot
-É um projeto Spring Boot em Kotlin
+# API de catálogo de livros
+
+API REST com cadastro e consulta de livros, autores e categorias. Inclui endpoints de endereços, países e estados e testes de serviço.
+
+## Tecnologias
+
+Kotlin, Java 17, Spring Boot, Spring Data JPA, H2 e Gradle.
+
+## Execução local
+
+Entre em `cadastrar-pessoa/cadastrar-pessoa` e execute `./gradlew bootRun`. Use `./gradlew test` para rodar a suíte.
